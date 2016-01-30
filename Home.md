@@ -27,7 +27,7 @@ Elizabeth Martinez Mantilla
 
 <td>Usuario Git</td>
 
-<td><a target="_blank" href="https://github.com/jcnino11">jcnino11</a>
+<td><a target="_blank" href="https://github.com/ellie0217">ellie0217</a>
 </td>
 </tr>
 
@@ -37,7 +37,7 @@ Elizabeth Martinez Mantilla
 
 <td>
 
-Ingeniero de Sistemas de la Universidad Piloto de Colombia desde el 2010, con 5 años de experiencia en el desarrollo de aplicaciones Java standalone y web, para clientes públicos y privados, desarrollando la medida o productos, sobre diferentes frameworks y tecnologías de código abierto.
+Ingeniera de Sistemas de la Universidad Industrial de Santander, Asesora tecnológica y líder de la fase de Bootcamps de Apps.co,
 
 </td>
 
