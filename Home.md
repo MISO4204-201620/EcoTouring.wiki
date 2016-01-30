@@ -140,3 +140,71 @@ Líder de Desarrollo de Productos
 </tbody>
 
 </table>
+
+<table>
+
+<tbody>
+
+<tr>
+
+<td><img src="https://avatars0.githubusercontent.com/u/4930899?v=3&s=460" width="140" height="140"/></td>
+
+<td>
+
+Hugo Andrés Escobar Ciceri 
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Usuario Git</td>
+
+<td><a target="_blank" href="https://github.com/andresciceri">andresciceri</a>
+</td>
+</tr>
+
+<tr>
+
+<td>Biografía</td>
+
+<td>
+
+Ingeniero Telemático de la Universidad ICESI de la ciudad de Cali, 5 años de experiencia en desarrollo web y actualmente trabaja como Ingeniero de Desarrollo en el Instituto Alexander Von Humboldt.
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Rol</td>
+
+<td>
+
+Líder de Desarrollo de Activos
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Responsabilidades</td>
+
+<td>
+ <ul>
+  <li>Liderar al grupo en el desarrollo de activos de acuerdo a la arquitectura diseñada.</li>
+  <li>Asegurar que los activos sean configurables y reutilizables en los diferentes productos de la línea.</li>  
+  <li>Liderar el diseño de activos para cubrir todas las Commonalities y la mayor parte de Variabilities posible de acuerdo a los requerimientos.</li>
+<li>Liderar el diseño de pruebas para velar por la calidad de los activos.</li>
+<li>Aprovechar al máximo las capacidades de cada miembro del grupo en el desarrollo de los activos.</li>
+ </ul>
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
