@@ -208,3 +208,58 @@ Líder de Desarrollo de Activos
 </tbody>
 
 </table>
+
+<table>
+<tbody>
+<tr>
+<td><img src="" width="140" height="140"/></td>
+<td>
+Alejandro Troncoso Saavedra
+</td>
+</tr>
+<tr>
+<td>Usuario Git</td>
+<td><a target="_blank" href="https://github.com/atroncoso10">atroncoso10</a>
+</td>
+</tr>
+<tr>
+<td>Biografía</td>
+<td>
+Ingeniero de Sistemas de la Universidad Nacional de Colombia 2005, con 10 años de experiencia en el desarrollo de aplicaciones web en Oracle Apex y Java para clientes públicos y privados.
+</td>
+</tr>
+<tr>
+<td>Rol</td>
+<td>
+Líder de arquitectura
+</td>
+</tr>
+<tr>
+<td>Responsabilidades</td>
+<td>
+ <ul> 
+  <li>Liderar el grupo en la definición, diseño y desarrollo de la arquitectura de la línea del producto.</li>
+  <li>Liderar la verificación y validación de los requerimientos de la variabilidad de la línea contra la arquitectura.</li>
+  <li>Producir una arquitectura de la línea de calidad superior que corresponda con el alcance definido y que tenga en cuenta no sólo los requerimientos funcionales sino los atributos de calidad del producto.</li>
+  <li>Usar totalmente las capacidades y habilidades de los miembros del grupo.</li>
+ </ul>
+</td>
+</tr>
+<tr>
+<td>Rol</td>
+<td>
+Administración de la configuración
+</td>
+</tr>
+<tr>
+<td>Responsabilidades</td>
+<td>
+ <ul> 
+  <li>Velar porque el grupo tenga las herramientas y lo métodos adecuados para llevar su trabajo.</li>
+  <li>Velar porque ningún cambio no autorizado es realizado sobre productos congelados.</li>
+  <li>Liderar que los riesgos y los problemas sean registrados en la pagina del grupo y que se les haga seguimiento.</li>
+ </ul>
+</td>
+</tr>
+</tbody>
+</table>
