@@ -7,6 +7,7 @@ Nombre del grupo: Omicron
 
 Nombre del proyecto: EcoTouring
 
+**INTEGRANTES:**
 <table>
 
 <tbody>
@@ -262,4 +263,114 @@ Administración de la configuración
 </td>
 </tr>
 </tbody>
+</table>
+
+**PRESENTACIÓN FAMILIA DE PRODUCTOS:**
+
+<table>
+
+<tbody>
+
+<tr>
+
+<td>NOMBRE</td>
+<td>
+DESCRIPCIÓN
+</td>
+</tr>
+
+<tr>
+
+<td>NOMBRE</td>
+<td>
+DESCRIPCIÓN
+</td>
+</tr>
+
+<tr>
+
+<td> NOMBRE</td>
+<td>
+DESCRIPCIÓN
+</td>
+</tr>
+</tbody>
+
+</table>
+
+**METODOLOGÍA DE DESARROLLO:**
+
+<p>La metodología que vamos a emplear es SCRUM con los siguientes roles:</p>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th colspan="2" scope="col">SCRUM</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>Rol</td>
+
+<td>Persona</td>
+
+</tr>
+
+<tr>
+
+<td>Product owner</td>
+
+<td>Gerson Uriel Florez Morales</td>
+
+</tr>
+
+<tr>
+
+<td>Scrum master</td>
+
+<td>Hugo Andrés Escobar Ciceri</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo</td>
+
+<td>Elizabeth Martinez Mantilla</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo</td>
+
+<td>Alejandro Troncoso Saavedra</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo</td>
+
+<td> Gerson Uriel Florez Morales</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo</td>
+
+<td> Hugo Andrés Escobar Ciceri</td>
+
+</tr>
+</tbody>
+
 </table>
