@@ -37,7 +37,7 @@ Elizabeth Martinez Mantilla
 
 <td>
 
-Ingeniera de Sistemas de la Universidad Industrial de Santander, Asesora tecnológica y líder de la fase de Bootcamps de Apps.co,
+Ingeniera de Sistemas de la Universidad Industrial de Santander, 2 años de experiencia en desarrollo .NET - C# y visual Basic, 6 meses de experiencia en desarrollo Delphi; actualmente me desempeño como Asesora tecnológica y líder de la fase de Bootcamps de la iniciativa Apps.co, trabajo mas que todo en levantamiento de requerimiento base al core del negocio, y por medio de una casa de desarrollo se hace la implementación en la plataforma y reporte de incidencias.  
 
 </td>
 
@@ -49,7 +49,7 @@ Ingeniera de Sistemas de la Universidad Industrial de Santander, Asesora tecnol�
 
 <td>
 
-Líder de grupo
+Líder de Desarrollo de Productos
 
 </td>
 
@@ -61,10 +61,9 @@ Líder de grupo
 
 <td>
  <ul>
-  <li>Se dedica en el proyecto a resolver los conflictos del grupo.</li>
-  <li>Mantener informado al instructor sobre el progreso en el proyecto.</li>  
-  <li>Ser un facilitador efectivo en las reuniones de grupo del proyecto.</li>
-  <li>Liderar la planeación y el seguimiento del proyecto.</li>
+  <li>Liderar el proceso de definición, configuración y derivación de un producto concreto, construido a partir de los activos de la línea.</li>
+  <li>Garantizar la máxima reutilización de los artefactos en la línea</li>  
+  <li>Identificar de forma oportuna los posibles inconvenientes que pueda generar la reutilización de artefactos.</li>
  </ul>
 </td>
 
