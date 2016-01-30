@@ -7,15 +7,17 @@ Nombre del grupo: Omicron
 
 Nombre del proyecto: EcoTouring
 	
+<table>
+
 <tbody>
 
 <tr>
 
-<td><img src="https://drive.google.com/open?id=0B0VIOPP5QvOkbm5ic1R3UEZkdE0" width="140" height="140"/></td>
+<td><img src="https://avatars0.githubusercontent.com/u/13787006?v=3&s=400" width="140" height="140"/></td>
 
 <td>
 
-Elizabeth Martinez Mantilla
+Johan Camilo Nino Jiménez
 
 </td>
 
@@ -25,7 +27,7 @@ Elizabeth Martinez Mantilla
 
 <td>Usuario Git</td>
 
-<td><a target="_blank" href="https://github.com/ellie0217">ellie0217</a>
+<td><a target="_blank" href="https://github.com/jcnino11">jcnino11</a>
 </td>
 </tr>
 
