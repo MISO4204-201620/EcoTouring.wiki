@@ -212,7 +212,7 @@ Líder de Desarrollo de Activos
 <table>
 <tbody>
 <tr>
-<td><img src="" width="140" height="140"/></td>
+<td><img src="https://avatars1.githubusercontent.com/u/16909843?v=3&u=4dc05ca4fdcf2491249de449d33d54904baddc2e&s=140" width="140" height="140"/></td>
 <td>
 Alejandro Troncoso Saavedra
 </td>
