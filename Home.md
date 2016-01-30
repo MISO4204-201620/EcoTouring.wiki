@@ -6,6 +6,74 @@
 Nombre del grupo: Omicron
 
 Nombre del proyecto: EcoTouring
+
+<table>
+
+<tbody>
+
+<tr>
+
+<td><img src="https://avatars2.githubusercontent.com/u/16925495?v=3&u=4c26917ab892492872c7130d88e3e8eef94e04e1&s=140" width="140" height="140"/></td>
+
+<td>
+
+Gerson Uriel Florez Morales
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Usuario Git</td>
+
+<td><a target="_blank" href="https://github.com/gerflomo">gerflomo</a>
+</td>
+</tr>
+
+<tr>
+
+<td>Biografía</td>
+
+<td>
+
+Ingeniero de Sistemas de la Universidad Politecnico Grancolombiano, Especialista en Gerencia Informatica con 20 años de experiencia en el desarrollo de aplicaciones en casas de software. Desarrollando en .NET en los ultimos años 
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Rol</td>
+
+<td>
+
+
+Líder de grupo
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Responsabilidades</td>
+
+<td>
+ <ul>
+  <li>Se dedica en el proyecto a resolver los conflictos del grupo.</li>
+  <li>Mantener informado al instructor sobre el progreso en el proyecto.</li>  
+  <li>Ser un facilitador efectivo en las reuniones de grupo del proyecto.</li>
+  <li>Liderar la planeación y el seguimiento del proyecto.</li>
+ </ul>
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
 	
 <table>
 
