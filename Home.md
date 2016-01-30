@@ -6,3 +6,5 @@
 Nombre del grupo: Omicron
 
 Nombre del proyecto: EcoTouring
+
+Aleajandro Troncoso: Arquitecto, Líder de integración
