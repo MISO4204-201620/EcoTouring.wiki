@@ -6,14 +6,6 @@
 Nombre del grupo: Omicron
 
 Nombre del proyecto: EcoTouring
-### FABRICAS DE SOFTWARE Y LINEAS DE PRODUCTO
-
-## **Información del Grupo**
-
-Nombre del grupo: Omicron
-
-Nombre del proyecto: EcoTouring
-
 	
 [4:19:09 p. m.] Andres Ciceri: own_tables
 [4:22:37 p. m.] Andres Ciceri: <table>
