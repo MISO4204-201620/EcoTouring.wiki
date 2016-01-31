@@ -319,7 +319,7 @@ DESCRIPCIÓN
 
 **METODOLOGÍA DE DESARROLLO:**
 
-<p>La metodología que vamos a emplear es SCRUM con los siguientes roles:</p>
+<p>La metodología que vamos a emplear es SCRUM y definimos los roles así:</p>
 
 <table>
 
