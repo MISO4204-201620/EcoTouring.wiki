@@ -265,7 +265,7 @@ Administración de la configuración
 </tbody>
 </table>
 
-**PRESENTACIÓN FAMILIA DE PRODUCTOS:**
+**FAMILIA DE PRODUCTOS:**
 
 <table>
 
@@ -318,9 +318,9 @@ DESCRIPCIÓN
 
 <tr>
 
-<td>**ROL**</td>
+<td>ROL</td>
 
-<td>**NOMBRE**</td>
+<td>NOMBRE</td>
 
 </tr>
 
