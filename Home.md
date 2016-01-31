@@ -272,12 +272,12 @@ Administración de la configuración
 <tbody>
 
 <tr>
-1. Ranking destacados del mes (mostrar el ranking de sitios, servicios de ecoturismo en precios, calidad, calificación de los clientes ) 
+<td>1. Ranking destacados del mes (mostrar el ranking de sitios, servicios de ecoturismo en precios, calidad, calificación de los clientes ) 
 </td>
 </tr>
 
 <tr>
-2. Creación de blogs por ecoturista
+<td>2. Creación de blogs por ecoturista
 </td>
 </tr>
 </tbody>
