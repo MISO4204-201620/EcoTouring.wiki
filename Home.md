@@ -265,6 +265,39 @@ Administración de la configuración
 </tbody>
 </table>
 
+**NUEVOS ELEMENTOS:**
+
+<table>
+
+<tbody>
+
+<tr>
+
+<td>NOMBRE</td>
+<td>
+DESCRIPCIÓN
+</td>
+</tr>
+
+<tr>
+
+<td>NOMBRE</td>
+<td>
+DESCRIPCIÓN
+</td>
+</tr>
+
+<tr>
+
+<td> NOMBRE</td>
+<td>
+DESCRIPCIÓN
+</td>
+</tr>
+</tbody>
+
+</table>
+
 **FAMILIA DE PRODUCTOS:**
 
 <table>
