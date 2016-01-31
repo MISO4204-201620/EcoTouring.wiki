@@ -14,7 +14,7 @@ Nombre del proyecto: EcoTouring
 
 <tr>
 
-<td><img src="https://avatars2.githubusercontent.com/u/16925495?v=3&u=4c26917ab892492872c7130d88e3e8eef94e04e1&s=140" width="140" height="140"/></td>
+<td><img src="https://drive.google.com/file/d/0B0VIOPP5QvOkSHp5VjNhSkVhTEk/view?usp=sharing" width="140" height="140"/></td>
 
 <td>
 
