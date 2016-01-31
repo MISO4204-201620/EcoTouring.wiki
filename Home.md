@@ -398,7 +398,7 @@ DESCRIPCIÓN
 
 **1. MODELO CANVAS**
 
-![Modelo Canvas](https://drive.google.com/file/d/0B0VIOPP5QvOkSHp5VjNhSkVhTEk/view?usp=sharing)
+![Modelo Canvas](https://github.com/MISO4204-201620/EcoTouring/blob/master/canvas)
 
 **2. PRESENTACIÓN ECOTOURING**
 
