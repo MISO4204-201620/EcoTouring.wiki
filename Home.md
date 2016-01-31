@@ -318,9 +318,9 @@ DESCRIPCIÓN
 
 <tr>
 
-<td>Rol</td>
+<td>ROL</td>
 
-<td>Persona</td>
+<td>NOMBRE</td>
 
 </tr>
 
