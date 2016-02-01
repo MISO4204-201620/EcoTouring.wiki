@@ -292,7 +292,7 @@ Administración de la configuración
 
 <tr>
 
-<td>NOMBRE</td>
+<td>EcoTouringPlan</td>
 <td>
 DESCRIPCIÓN
 </td>
@@ -300,7 +300,7 @@ DESCRIPCIÓN
 
 <tr>
 
-<td>NOMBRE</td>
+<td>EcoTouringShop</td>
 <td>
 DESCRIPCIÓN
 </td>
@@ -308,7 +308,7 @@ DESCRIPCIÓN
 
 <tr>
 
-<td> NOMBRE</td>
+<td>EcoTouringSupply</td>
 <td>
 DESCRIPCIÓN
 </td>
