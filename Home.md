@@ -294,7 +294,7 @@ Administración de la configuración
 
 <td>EcoTouringPlan</td>
 <td>
-DESCRIPCIÓN
+Paquete completo para turistas que desean encontrar la mejor oferta de turismo en un sólo lugar.
 </td>
 </tr>
 
@@ -302,7 +302,7 @@ DESCRIPCIÓN
 
 <td>EcoTouringShop</td>
 <td>
-DESCRIPCIÓN
+Paquete para compras ...
 </td>
 </tr>
 
@@ -310,7 +310,7 @@ DESCRIPCIÓN
 
 <td>EcoTouringSupply</td>
 <td>
-DESCRIPCIÓN
+Espacio publicitario y comercial prestadores de servicios de turismo. Adaptable a múltiples categorías y paquetes.
 </td>
 </tr>
 </tbody>
