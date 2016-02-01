@@ -302,7 +302,7 @@ Paquete completo para turistas que desean encontrar la mejor oferta de turismo e
 
 <td>EcoTouringShop</td>
 <td>
-Paquete para compras ...
+Paquete especializado en compra/venta de productos y accesorios para los viajes turísticos.
 </td>
 </tr>
 
