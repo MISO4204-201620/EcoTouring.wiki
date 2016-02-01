@@ -398,7 +398,8 @@ Espacio publicitario y comercial para prestadores de servicios de turismo. Adapt
 
 **1. MODELO CANVAS**
 
-![Modelo Canvas](https://drive.google.com/file/d/0B0VIOPP5QvOkSHp5VjNhSkVhTEk/view?usp=sharing)
+<img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/canvas2.png?raw=true" alt="Canvas">
+
 
 **2. PRESENTACIÓN ECOTOURING**
 
