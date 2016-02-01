@@ -310,7 +310,7 @@ Paquete especializado en compra/venta de productos y accesorios para los viajes 
 
 <td>EcoTouringSupply</td>
 <td>
-Espacio publicitario y comercial prestadores de servicios de turismo. Adaptable a múltiples categorías y paquetes.
+Espacio publicitario y comercial para prestadores de servicios de turismo. Adaptable a múltiples categorías y paquetes.
 </td>
 </tr>
 </tbody>
