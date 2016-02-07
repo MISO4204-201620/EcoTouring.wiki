@@ -6,7 +6,9 @@
 
 <tr>
 <td> Actores: </td>
-<td>Cliente, Proveedor, Administrador, Sistema</td>
+<td>Cliente, Proveedor, Administrador, Sistema
+<img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/agentes.png">
+</td>
 </tr>
 
 <tr>
