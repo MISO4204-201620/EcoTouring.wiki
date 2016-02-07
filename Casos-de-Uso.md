@@ -77,7 +77,23 @@
 
 <td>Caso de Uso-Cliente</td>
 
-<td></td>
+<td><img src="" alt="Canvas"></td>
+
+</tr>
+
+<tr>
+
+<td>Caso de Uso-Proveedor</td>
+
+<td><img src="" alt="Canvas"></td>
+
+</tr>
+
+<tr>
+
+<td>Caso de Uso-Administrador</td>
+
+<td><img src="" alt="Canvas"></td>
 
 </tr>
 </tbody>
