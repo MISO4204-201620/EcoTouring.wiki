@@ -2,13 +2,39 @@
 </br>
 <table style="width:100%">
   <tr>
-    <td>Jill</td>
-    <td>Smith</td> 
-    <td>50</td>
+    <td>Host</td>
+    <td>54.174.139.165</td>
   </tr>
   <tr>
-    <td>Eve</td>
-    <td>Jackson</td> 
-    <td>94</td>
+    <td>Port</td>
+    <td>1521</td>
+  </tr>
+  <tr>
+    <td>SID</td>
+    <td>xe</td>
+  </tr>
+  <tr>
+    <td>fabricasw</td>
+    <td>fabricasw</td>
+  </tr>
+  <tr>
+    <td>Edición Web</td>
+    <td>http://54.174.139.165:8080/ords/</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>atroncoso10</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
   </tr>
 </table>
