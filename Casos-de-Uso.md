@@ -75,20 +75,6 @@
 <td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/administrador.png"></td>
 </tr>
 
-<tr>
-
-<td></td>
-
-<td>
- <ul>
-  <li></li>
-  <li></li>  
-  <li></li>
-  <li></li>
- </ul>
-</td>
-
-</tr>
 </tbody>
 
 </table>
