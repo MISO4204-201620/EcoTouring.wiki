@@ -59,8 +59,23 @@
 </tr>
 
 <tr>
-
 <td>Caso de Uso-Cliente</td>
+<td><img src=""></td>
+</tr>
+
+<tr>
+<td>Caso de Uso-Proveedor</td>
+<td><img src=""></td>
+</tr>
+
+<tr>
+<td>Caso de Uso-Administrador</td>
+<td><img src=""></td>
+</tr>
+
+<tr>
+
+<td></td>
 
 <td>
  <ul>
@@ -70,30 +85,6 @@
   <li></li>
  </ul>
 </td>
-
-</tr>
-
-<tr>
-
-<td>Caso de Uso-Cliente</td>
-
-<td><img src=""></td>
-
-</tr>
-
-<tr>
-
-<td>Caso de Uso-Proveedor</td>
-
-<td><img src=""></td>
-
-</tr>
-
-<tr>
-
-<td>Caso de Uso-Administrador</td>
-
-<td><img src=""></td>
 
 </tr>
 </tbody>
