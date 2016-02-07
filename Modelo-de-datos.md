@@ -14,7 +14,7 @@
     <td>xe</td>
   </tr>
   <tr>
-    <td>fabricasw</td>
+    <td>admin</td>
     <td>fabricasw</td>
   </tr>
   <tr>
