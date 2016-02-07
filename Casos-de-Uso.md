@@ -5,7 +5,7 @@
 <tbody>
 
 <tr>
-<td> Actores: </td>
+<td> **Actores:** </td>
 <td>Cliente, Proveedor, Administrador, Sistema
 <img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/agentes.png">
 </td>
