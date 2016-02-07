@@ -60,7 +60,7 @@
 
 <tr>
 <td>Caso de Uso-Cliente</td>
-<td><img src=""></td>
+<td><img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/cliente.png"></td>
 </tr>
 
 <tr>
