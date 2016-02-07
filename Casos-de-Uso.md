@@ -99,4 +99,7 @@
 </tbody>
 
 </table>
+
+### Especificaciones de Casos de Uso
+- [https://uniandes-my.sharepoint.com/personal/a_troncoso10_uniandes_edu_co/_layouts/15/WopiFrame.aspx?sourcedoc={3105F6E0-D790-4184-BCC2-387E508D037D}&file=EcoTouring_Casos%20de%20Uso.docx&action=default](Ver Documento)
 	
