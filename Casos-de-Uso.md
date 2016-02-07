@@ -34,26 +34,19 @@
   <li>CU-14 Comprar Paquete de Servicio</li>
  <li>CU-15 Solicitar Baja de Cuenta </li>
  <li>CU-16 Actualizar información </li>
- <li></li>
- <li></li>
- <li></li>
- <li></li>
- <li></li>
- <li></li>
- </ul> 
-
-CU-17 Publicar ofertas de servicios individuales 
-CU-18 Publicar ofertas de paquetes  
-CU-19 Responder Preguntas 
-CU-20 Consultar Histórico de Ventas 
-CU-21 Consultar Histórico de Transacción 
-CU-22 Enviar mensajes 
-CU-23 Solicitar Baja de Servicio 
-CU-24 Generar Reporte 
-CU-25 Configurar MP 
-CU-26 Registrar Proveedores 
-CU-27 Administrar Catalogo 
-CU-28 Monitoreo de Rendimiento  
+ <li>CU-17 Publicar ofertas de servicios individuales</li>
+ <li>CU-18 Publicar ofertas de paquetes</li>
+ <li>CU-19 Responder Preguntas</li>
+ <li>CU-20 Consultar Histórico de Ventas</li>
+ <li>CU-21 Consultar Histórico de Transacción </li>
+ <li>CU-22 Enviar Mensajes</li>
+ <li>CU-23 Solicitar Baja de Servicio </li>
+ <li>CU-24 Generar Reporte </li>
+ <li>CU-25 Configurar MP </li>
+ <li>CU-26 Registrar Proveedores</li>
+ <li>CU-27 Administrar Catalogo </li>
+ <li>CU-28 Monitoreo de Rendimiento</li>
+ </ul>    
 </td>
 </tr>
 
