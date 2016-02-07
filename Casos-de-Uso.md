@@ -1,12 +1,14 @@
+# CASOS DE USO ECOTOURING
+
 <table>
 
 <tbody>
 
 <tr>
 
-<td><</td>
+<td> Actores: </td>
 
-<td></td>
+<td>Cliente, Proveedor, Administrador, Sistema</td>
 
 </tr>
 
