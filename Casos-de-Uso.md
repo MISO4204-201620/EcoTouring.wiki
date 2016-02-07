@@ -72,7 +72,7 @@
 
 <tr>
 <td>Caso de Uso-Administrador</td>
-<td><img src=""></td>
+<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/administrador.png"></td>
 </tr>
 
 <tr>
