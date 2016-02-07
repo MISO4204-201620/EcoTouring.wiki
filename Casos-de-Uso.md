@@ -15,7 +15,7 @@
 </tr>
 
 <tr>
-<td>Casos de Uso</td>
+<td>Listado de Casos de Uso</td>
 <td>
  <ul>
   <li>CU-01 Registrar usuario </li>
@@ -60,7 +60,7 @@
 
 <tr>
 
-<td></td>
+<td>Caso de Uso-Cliente</td>
 
 <td>
  <ul>
@@ -73,6 +73,13 @@
 
 </tr>
 
+<tr>
+
+<td>Caso de Uso-Cliente</td>
+
+<td></td>
+
+</tr>
 </tbody>
 
 </table>
