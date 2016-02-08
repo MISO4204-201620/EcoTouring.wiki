@@ -38,3 +38,5 @@
     <td>fabricasw</td>
   </tr>
 </table>
+
+<img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/modeloEr.png">
