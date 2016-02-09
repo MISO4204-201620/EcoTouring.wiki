@@ -26,3 +26,5 @@
 </tbody>
 
 </table>
+
+<img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/classDiagram.png">
