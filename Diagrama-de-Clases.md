@@ -18,7 +18,11 @@
 <td>Listado de Clases</td>
 <td>
  <ul>
-  <li>CL-01 Registrar usuario</li>
+  <li>Agente: Clientes, Proveedores, Administradores</li>
+  <li>Item: Producto, Servicio, Paquete</li>
+  <li>Conversación: Pregunta/Respuesta, Comentarios</li>
+  <li>Transacción: Compras</li>
+  <li>Tipo: Gestión de lista</li>
  </ul>    
 </td>
 </tr>
