@@ -1,19 +1,16 @@
-# CASOS DE USO ECOTOURING
-
+# CASOS DE USO 2 ECOTOURING 
 <table>
-
 <tbody>
-
 <tr>
 <td>Actores: </td>
 <td>Cliente, Proveedor, Administrador, Sistema
-<img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/agentes.png">
+<img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/CU-actores.png">
 </td>
 </tr>
 
 <tr>
-<td>Módulos: </td>
-<td>Personas, Autenticación/Autorización, Compras, Administración, Mensajes</td>
+<td>General: </td>
+<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/CU-general.png"></td>
 </tr>
 
 <tr>
@@ -61,24 +58,41 @@
 </tr>
 
 <tr>
-<td>Caso de Uso-Cliente</td>
-<td><img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/cliente.png"></td>
+<td>Módulo Administración</td>
+<td><img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/CU-administracion.png"></td>
 </tr>
 
 <tr>
-<td>Caso de Uso-Proveedor</td>
-<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/cliente.png"></td>
+<td>Módulo Catálogo</td>
+<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/CU-catalogo.png"></td>
 </tr>
 
 <tr>
-<td>Caso de Uso-Administrador</td>
-<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/administrador.png"></td>
+<td>Módulo Cómpras</td>
+<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/CU-compras.png"></td>
 </tr>
 
 <tr>
-<td>Caso de Uso-Sistema</td>
-<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/sistema.png"></td>
+<td>Módulo Mensajes</td>
+<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/CU-mensajes.png"></td>
 </tr>
+
+<tr>
+<td>Módulo Reportes</td>
+<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/CU-reportes.png"></td>
+</tr>
+
+<tr>
+<td>Módulo Usuarios</td>
+<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/CU-usuarios.png"></td>
+</tr>
+
+<tr>
+<td>Módulo Blog</td>
+<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/CU-blog.png"></td>
+</tr>
+
+
 </tbody>
 
 </table>
