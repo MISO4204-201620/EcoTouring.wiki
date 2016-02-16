@@ -67,7 +67,7 @@
 
 <tr>
 <td>Caso de Uso-Proveedor</td>
-<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/cliente.png"></td>
+<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/proveedor.png"></td>
 </tr>
 
 <tr>
