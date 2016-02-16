@@ -27,8 +27,16 @@
 </td>
 </tr>
 
+<tr>
+<td>Versión 2</td>
+<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/diagramasClases2.png"></td>
+</tr>
+
+<tr>
+<td>Versión 1</td>
+<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/classDiagram.png"></td>
+</tr>
+
 </tbody>
 
 </table>
-
-<img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/classDiagram.png">
