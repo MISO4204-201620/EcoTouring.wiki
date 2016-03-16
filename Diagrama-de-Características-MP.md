@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/Diagrama_Caracteristicas_MarketPlace.png">
+<img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/images/Diagrama_Caracteristicas_MarketPlace.png">
