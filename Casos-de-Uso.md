@@ -4,13 +4,13 @@
 <tr>
 <td>Actores: </td>
 <td>Cliente, Proveedor, Administrador, Sistema
-<img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/CU-actores.png">
+<img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/images/CU-actores.png">
 </td>
 </tr>
 
 <tr>
 <td>General: </td>
-<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/CU-general.png"></td>
+<td><img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/images/CU-general.png"></td>
 </tr>
 
 <tr>
@@ -59,12 +59,12 @@
 
 <tr>
 <td>Módulo Administración</td>
-<td><img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/CU-administracion.png"></td>
+<td><img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/images/CU-administracion.png"></td>
 </tr>
 
 <tr>
 <td>Módulo Catálogo</td>
-<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/CU-catalogo.png"></td>
+<td><img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/images/CU-catalogo.png"></td>
 </tr>
 
 <tr>
@@ -79,12 +79,12 @@
 
 <tr>
 <td>Módulo Reportes</td>
-<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/CU-reportes.png"></td>
+<td><img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/images/CU-reportes.png"></td>
 </tr>
 
 <tr>
 <td>Módulo Usuarios</td>
-<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/CU-usuarios.png"></td>
+<td><img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/images/CU-usuarios.png"></td>
 </tr>
 
 <tr>
