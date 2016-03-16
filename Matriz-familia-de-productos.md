@@ -20,9 +20,15 @@
 <td>Mensajería Interna</td>
 <td>Opción de mensajería entre usuarios autenticados</td>
 </tr>
+<tr>
+<td>Blog</td>
+<td>Publicación de contenido por parte de los clientes</td>
+</tr>
+
 </tbody>
 </table>
 <br/>
+
 <h2>Familia de productos</h2>
 <br/>
 <table>
