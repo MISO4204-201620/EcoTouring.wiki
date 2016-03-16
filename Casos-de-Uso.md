@@ -69,12 +69,12 @@
 
 <tr>
 <td>Módulo Cómpras</td>
-<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/CU-compras.png"></td>
+<td><img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/images/CU-compras.png"></td>
 </tr>
 
 <tr>
 <td>Módulo Mensajes</td>
-<td><img src="https://raw.githubusercontent.com/MISO4204-201620/EcoTouring/master/CU-mensajes.png"></td>
+<td><img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/images/CU-mensajes.png"></td>
 </tr>
 
 <tr>
