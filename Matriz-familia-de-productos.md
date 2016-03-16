@@ -1,6 +1,6 @@
 #EcoTouring
 
-<h1>Modulos</h1>
+<h2>Modulos</h2>
 
 <table>
 <tbody>
@@ -23,6 +23,7 @@
 </tbody>
 </table>
 <br/>
+<h2>Familia de productos</h2>
 <br/>
 <table>
 <tbody>
