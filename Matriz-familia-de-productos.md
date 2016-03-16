@@ -1,6 +1,6 @@
 #EcoTouring
 
-Modulso
+<h1>Modulos</h1>
 
 <table>
 <tbody>
@@ -27,16 +27,16 @@ Modulso
 <table>
 <tbody>
 <tr>
-<td>#EcoTouring Full</td>
-<td>Core + Social + Blog </td>
+<td>EcoTouring Full</td>
+<td>Core + Social + Blog + Reportes + Mensajería</td>
 </tr>
 <tr>
-<td>#EcoTouring Social</td>
-<td>Core + Redes Sociales: Facebook y Twitter</td>
+<td>EcoTouring Social</td>
+<td>Core + Redes Sociales: Facebook y Twitter + Blog</td>
 </tr>
 <tr>
-<td>#EcoTouring Básico</td>
-<td>Core</td>
+<td>EcoTouring Básico</td>
+<td>Core + Blog</td>
 </tr>
 </tbody>
 </table>
