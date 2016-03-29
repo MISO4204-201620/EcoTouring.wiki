@@ -26,7 +26,10 @@
  </ul>    
 </td>
 </tr>
-
+<tr>
+<td>Versión 3</td>
+<td><img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/images/Diagrama_Clases_Ecotouring.png"></td>
+</tr>
 <tr>
 <td>Versión 2</td>
 <td><img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/images/diagramasClases2.png"></td>
