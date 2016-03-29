@@ -26,12 +26,6 @@ Presentación DEMO
 
 </table>
 
-**ENTREGABLES:**
-
-**1. MODELO CANVAS**
-
-<img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/canvas2.png?raw=true" alt="Canvas">
-
 
 **2. PRESENTACIÓN ECOTOURING**
 
