@@ -14,13 +14,22 @@ Video DEMO Git
 
 <tr>
 <td>
-Framework
-Dropwizard agrupa todas las tecnologías del back-end, entre ellas:
-Java como lenguaje
-Hibernate como orm (object relational mapping)
-JDK 1.8
-Hibernate - se usan las anotaciones
-JSON para la representación de los documentos.
+<ul>
+<li type="circle">Framework</li>
+<li type="square">Dropwizard agrupa todas las tecnologías del back-end, entre ellas:</li>
+<li type="disc">Java como lenguaje</li>
+<li type="disc">Hibernate como orm (object relational mapping)</li>
+<li type="circle">JDK 1.8</li>
+<li type="circle">Hibernate - se usan las anotaciones</li>
+<li type="circle">JSON para la representación de los documentos</li>
+</ul>
+
+
+
+
+
+
+
 
 </td>
 </tr>
