@@ -22,15 +22,12 @@ Video DEMO Git
 <li type="circle">JDK 1.8</li>
 <li type="circle">Hibernate - se usan las anotaciones</li>
 <li type="circle">JSON para la representación de los documentos</li>
+<li type="circle">Servicios REST para exponer las interfaces </li>
+<li type="circle">JETTY como servidor web</li>
+<li type="circle">Se compila en un FAT JAR  que contiene todas las librerías  </li>
+<li type="circle">Para correr la aplicación se usa MAVEN </li>
+<li type="circle">Se usa GIT HUB  como repositorio</li>
 </ul>
-
-
-
-
-
-
-
-
 </td>
 </tr>
 
