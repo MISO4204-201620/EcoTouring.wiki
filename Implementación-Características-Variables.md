@@ -1,4 +1,4 @@
-#Implementación Características variables
+# Implementación Características Variables
 
 
 Características variables:
