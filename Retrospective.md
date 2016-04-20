@@ -24,7 +24,7 @@
 4 <br/>
 
 # Menos de
-1 No estancarnos en problemas minimos, que nos impidan el avance del proyecto<br/>
+1 No estancarnos en problemas mínimos, que nos impidan el avance del proyecto<br/>
 2 <br/>
 3 <br/>
 4 <br/>
