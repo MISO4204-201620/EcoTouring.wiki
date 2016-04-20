@@ -7,8 +7,8 @@
 # Más de
 1 Investigación de tecnologías<br/>
 2 Trabajo colectivo<br/>
-3 <br/>
-4 <br/>
+3 Reuniones, no solo presenciales, sino también virtuales entre semana<br/>
+4 Pedirle retroalimentación al cliente<br/>
 
 # Seguir haciendo
 1 Comunicación fluida por whatsapp<br/>
@@ -18,8 +18,8 @@
 
 
 # Dejar de hacer
-1 Esperar al fin de semana <br/>
-2 <br/>
+1 Esperar al fin de semana para trabajar en el proyecto<br/>
+2 Tratar de definir bien los requerimientos y no suponer<br/>
 3 <br/>
 4 <br/>
 
