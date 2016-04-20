@@ -1,29 +1,29 @@
 # Comenzar a hacer 
-1 Más pruebas de todo el sistema
-2 Mejorar la planeación
-3 Unificar el conocimiento, en este momento está divido el front y el back
-4 Hacer más seguimiento de las tareas individuales
+1 Más pruebas de todo el sistema<br/>
+2 Mejorar la planeación<br/>
+3 Unificar el conocimiento, en este momento está divido el front y el back<br/>
+4 Hacer más seguimiento de las tareas individuales<br/>
 
 # Más de
-1 Comunicación fluida por whatsapp
-2 Motivación intrínseca
-3 Llegar a acuerdos rápidamente
-4 Visión compartida del proyecto
+1 Comunicación fluida por whatsapp<br/>
+2 Motivación intrínseca<br/>
+3 Llegar a acuerdos rápidamente<br/>
+4 Visión compartida del proyecto<br/>
 
 # Seguir haciendo
-1
-2
-3
-4
+1 <br/>
+2 <br/>
+3 <br/>
+4 <br/>
 
 # Dejar de hacer
-1
-2
-3
-4
+1 <br/>
+2 <br/>
+3 <br/>
+4 <br/>
 
 # Menos de
-1
-2
-3
-4
+1 <br/>
+2 <br/>
+3 <br/>
+4 <br/>
