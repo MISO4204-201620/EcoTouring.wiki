@@ -19,12 +19,12 @@
 
 # Dejar de hacer
 1 Esperar al fin de semana para trabajar en el proyecto<br/>
-2 Tratar de definir bien los requerimientos y no suponer<br/>
-3 <br/>
+2 No suponer para poder definir bien los requerimientos y no suponer<br/>
+3 No ser impuntuales y salirnos antes de las reuniones de trabajo<br/>
 4 <br/>
 
 # Menos de
-1 <br/>
+1 No estancarnos en problemas minimos, que nos impidan el avance del proyecto<br/>
 2 <br/>
 3 <br/>
 4 <br/>
