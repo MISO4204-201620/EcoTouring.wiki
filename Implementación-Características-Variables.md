@@ -49,3 +49,31 @@ Flujo de la entrega final
 3 usar el archivo para editar el maven 
 4 hacer el package del maven
 5 hacer el despliegue
+
+
+class Derivador
+
+List <String> config;
+
+derivar(){
+  incluirCore();
+  if(b){
+    aspectj.weave(b);
+  }
+  if(c){
+    //patron decorador
+    abrir
+    set= true
+    
+    escribir una propiedad en un archivo .properties
+     
+   }
+
+  if(d){
+    abrir
+    add
+    write
+    jaxb agregar dependency en el pom
+  }
+
+}
