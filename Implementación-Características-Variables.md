@@ -33,3 +33,9 @@ Decorador para agregar funcionalidad de notificaciones, checkout + notificación
 Factory, es una nueva clase con un case, en el main llegue el dato de la configuración, es una lista de strings.   Sirve para características excluyentes.
 
 Strategy por ejemplo sirve para calcular los impuestos en diferentes paises, estrategia cobrar paquete o cobrar servicio (este no depende del archivo de configuración) (estrategias de pago, visa, pse)
+
+REST
+
+Opción 1 Encapsular un pedazo en el un jar y en maven hacerlo como una dependencia opcional, con jaxb un pom generico y se le agrega el add del dependenci, o usar arquetipos.
+Opción 2 No registrar el recurso en Dropwizard.application, if
+Opción 3 Usar aspectos para registar el recurso
