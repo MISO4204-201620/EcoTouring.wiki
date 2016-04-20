@@ -39,3 +39,13 @@ REST
 Opción 1 Encapsular un pedazo en el un jar y en maven hacerlo como una dependencia opcional, con jaxb un pom generico y se le agrega el add del dependenci, o usar arquetipos.
 Opción 2 No registrar el recurso en Dropwizard.application, if
 Opción 3 Usar aspectos para registar el recurso
+
+
+--
+Flujo de la entrega final
+
+1 Configurar en feautreid
+2 Poner el archivo que tiene un string en una carpeta específica
+3 usar el archivo para editar el maven 
+4 hacer el package del maven
+5 hacer el despliegue
