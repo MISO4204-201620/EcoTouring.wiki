@@ -19,7 +19,7 @@
 
 # Dejar de hacer
 1 Esperar al fin de semana para trabajar en el proyecto<br/>
-2 No suponer para poder definir bien los requerimientos y no suponer<br/>
+2 No suponer para poder definir bien los requerimientos<br/>
 3 No ser impuntuales y salirnos antes de las reuniones de trabajo<br/>
 4 <br/>
 
