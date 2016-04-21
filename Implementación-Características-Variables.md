@@ -42,10 +42,10 @@ Opción 3 Usar aspectos para registar el recurso
 
 
 --
-Flujo de la entrega final
+#Flujo de la entrega final
 
-1 Configurar en FeatureIDE
-2 Poner el archivo producto.conf en la carpeta data del proyecto derivador
-3 Correr derivador.bat
-4 mvn package
-5 Desplegar
+1 Configurar en FeatureIDE<br>
+2 Poner el archivo producto.conf en la carpeta data del proyecto derivador<br>
+3 Correr sh derivador.sh<br>
+4 mvn package<br>
+5 Desplegar<br>
