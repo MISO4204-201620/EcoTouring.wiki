@@ -17,6 +17,8 @@
 - Ejemplo: Trabajamos con lo mínimo que sabemos e investigamos solo lo que toca, debemos conocer mucho más de la tecnología que cada uno maneja.<br/>
 - Mejora: Creemos que por el tiempo es muy difícil hacer esto, pero la idea es que podamos conocer mucho más sobre el tema.<br/> 
 2 Trabajo colectivo<br/>
+- Ejemplo:<br/>
+- Mejora:</br>
 3 Reuniones, no solo presenciales, sino también virtuales entre semana<br/>
 - Ejemplo: Nos reunimos una vez a la semana presencialmente.<br/>
 - Mejora: Creemos que debemos vernos por lo menos una vez más por un medio virtual para socializar los avances antes de la reunión presencial. <br/>
@@ -26,19 +28,43 @@
 
 # Seguir haciendo
 1 Comunicación fluida por whatsapp<br/>
+- Ejemplo:<br/>
+- Mejora:<br/>
 2 Motivación intrínseca<br/>
+- Ejemplo:<br/>
+- Mejora:<br/>
 3 Llegar a acuerdos rápidamente<br/>
+- Ejemplo:<br/>
+- Mejora:<br/>
 4 Visión compartida del proyecto<br/>
+- Ejemplo:<br/>
+- Mejora:<br/>
 
 
 # Dejar de hacer
 1 Esperar al fin de semana para trabajar en el proyecto<br/>
+- Ejemplo:<br/>
+- Mejora:<br/>
 2 No suponer para poder definir bien los requerimientos<br/>
+- Ejemplo:<br/>
+- Mejora:<br/>
 3 No ser impuntuales y salirnos antes de las reuniones de trabajo<br/>
+- Ejemplo:<br/>
+- Mejora:<br/>
 4 <br/>
+- Ejemplo:<br/>
+- Mejora:<br/>
 
 # Menos de
 1 No estancarnos en problemas mínimos, que nos impidan el avance del proyecto<br/>
+- Ejemplo:<br/>
+- Mejora:<br/>
 2 <br/>
+- Ejemplo:</br>
+- Mejora:</br>
 3 <br/>
+- Ejemplo:</br>
+- Mejora:</br>
 4 <br/>
+- Ejemplo:<br/>
+- Mejora:<br/>
