@@ -14,9 +14,13 @@
 
 # Más de
 1 Investigación de tecnologías<br/>
+- Ejemplo: Trabajamos con lo mínimo que sabemos e investigamos solo lo que toca, debemos conocer mucho más de la tecnología que cada uno maneja.<br/>
+- Mejora: Creemos que por el tiempo es muy difícil hacer esto, pero la idea es que podamos conocer mucho más sobre el tema.<br/> 
 2 Trabajo colectivo<br/>
 3 Reuniones, no solo presenciales, sino también virtuales entre semana<br/>
+- Nos reunimos una vez a la semana presencialmente, pero creemos que debemos vernos por lo menos una vez más por un medio virtual para socializar los avances antes de la reunión presencial. <br/>
 4 Pedirle retroalimentación al cliente<br/>
+- Muchas veces tenemos dudas y suponemos sobre cierto proceso y no hacemos preguntas directas al cliente quién es quién conoce lo que quiere.<br/>
 
 # Seguir haciendo
 1 Comunicación fluida por whatsapp<br/>
