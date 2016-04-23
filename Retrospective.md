@@ -18,7 +18,7 @@
 - Mejora: Creemos que por el tiempo es muy difícil hacer esto, pero la idea es que podamos conocer mucho más sobre el tema.<br/> 
 2 Trabajo colectivo<br/>
 - Ejemplo:<br/>
-- Mejora:</br>
+- Mejora:<br/>
 3 Reuniones, no solo presenciales, sino también virtuales entre semana<br/>
 - Ejemplo: Nos reunimos una vez a la semana presencialmente.<br/>
 - Mejora: Creemos que debemos vernos por lo menos una vez más por un medio virtual para socializar los avances antes de la reunión presencial. <br/>
