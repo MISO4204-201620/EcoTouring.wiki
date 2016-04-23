@@ -28,18 +28,13 @@
 
 # Seguir haciendo
 1 Comunicación fluida por whatsapp<br/>
-- Ejemplo:<br/>
-- Mejora:<br/>
+- Ejemplo: Siempre nos hablamos por whatsapp, pero la comunicación siempre es fluida, siempre nos respondemos al momento que es y se necesita y nos comunicamos todo lo que hacemos<br/>
 2 Motivación intrínseca<br/>
-- Ejemplo:<br/>
-- Mejora:<br/>
+- Ejemplo: Estamos muy motivados en él cursos y el desarrollo del proyecto, siempre nos apoyamos y nos damos buena energía, jamás nos criticamos, siempre trabajamos de la mejor manera<br/>
 3 Llegar a acuerdos rápidamente<br/>
-- Ejemplo:<br/>
-- Mejora:<br/>
+- Ejemplo: Generalmente discutiremos todas las desiciones, y tomamos desiciones pronto entre todos, lo que permite que el trabajo fluya.<br/>
 4 Visión compartida del proyecto<br/>
-- Ejemplo:<br/>
-- Mejora:<br/>
-
+- Ejemplo: Al igual que los acuerdos, tenemos el objetivo claro y conceptos compartidos, lo que permite que rápidamente logremos saber que tenemos que hacer<br/>
 
 # Dejar de hacer
 1 Esperar al fin de semana para trabajar en el proyecto<br/>
