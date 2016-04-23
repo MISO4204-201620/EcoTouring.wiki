@@ -60,11 +60,11 @@
 - Ejemplo:<br/>
 - Mejora:<br/>
 2 <br/>
-- Ejemplo:</br>
-- Mejora:</br>
+- Ejemplo:<br/>
+- Mejora:<br/>
 3 <br/>
-- Ejemplo:</br>
-- Mejora:</br>
+- Ejemplo:<br/>
+- Mejora:<br/>
 4 <br/>
 - Ejemplo:<br/>
 - Mejora:<br/>
