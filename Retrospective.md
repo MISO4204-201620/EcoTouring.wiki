@@ -1,6 +1,6 @@
 # Comenzar a hacer 
 1 Más pruebas de todo el sistema<br/>
-- ejemplo: cuando hacemos algún desarrollo, no hacemos pruebas de ese, esperamos al final cuando ya todo lo demás esté listo.<br/>
+- ejemplo: cuando hacemos algún desarrollo, no hacemos pruebas de ese, esperamos al final cuando ya todo lo demás esté listo.
 2 Mejorar la planeación<br/>
 - ejemplo: vamos viendo en el camino que toca hacer, sin embargo ya empezamos a generar documentos, donde planteamos el paso a paso de lo que toca hacer, estado y responsable. <br/>
 3 Unificar el conocimiento, en este momento está divido el front y el back<br/>
