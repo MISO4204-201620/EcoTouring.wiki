@@ -1,4 +1,4 @@
-# Comenzar a hacer 
+# Comenzar a hacer <br/>
 1 Más pruebas de todo el sistema<br/>
 - Ejemplo: cuando hacemos algún desarrollo, no hacemos pruebas en el momento, esperamos al final cuando ya todo lo demás esté listo y es montando a producción<br/>
 - Mejora: Designamos a una persona que hiciera todas las pruebas necesarias de lo que se desarrolla así poder consolidar las mejoras que toque hacer.<br/>
