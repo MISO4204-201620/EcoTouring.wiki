@@ -12,10 +12,10 @@ Maven build profiles
 
 1 Escenarios concretos:
 
-Condition on constant:  Calificar servicios
-Binary replacement: (meter todo el blog en un jar) - redes sociales
+Condition on constant:  Calificar servicios - Alejo
+Binary replacement: (meter todo el blog en un jar) - Se hace sobre el POM - redes sociales
 Multiple implementation of components: 
-AspectosJ:  Blog
+AspectosJ:  Blog 
 Patrones (2) (vale uno que no resuelva variabilidad): login (factory, estrategy)
 front, hacer un nuevo servicio con la configuración
 
