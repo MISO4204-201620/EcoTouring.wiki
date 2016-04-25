@@ -38,17 +38,17 @@
 
 # Dejar de hacer
 1 Esperar al fin de semana para trabajar en el proyecto<br/>
-- Ejemplo:<br/>
-- Mejora:<br/>
+- Ejemplo:Cada uno es consciente de que por las ocupaciones que cada uno tiene, solo le dedica los fines de semana<br/>
+- Mejora:La idea es al identificar las tareas con sus respectivos dolientes, poder organizarnos mejor cada uno entre semana y poder trabajar en las diferentes tareas.<br/>
 2 No suponer para poder definir bien los requerimientos<br/>
-- Ejemplo:<br/>
-- Mejora:<br/>
+- Ejemplo:Siempre suponemos cosas que a veces o son y hacemos re-procesos.<br/>
+- Mejora:Quedamos en primero acudir a nuestro equipo, si la duda es general acudir al profesor lo más pronto y no perder tiempo.<br/>
 3 No ser impuntuales y salirnos antes de las reuniones de trabajo<br/>
-- Ejemplo:<br/>
-- Mejora:<br/>
-4 <br/>
-- Ejemplo:<br/>
-- Mejora:<br/>
+- Ejemplo:Muchas veces nos reunimos, pero no podemos todo el día o no podemos todos el tiempo que estipulamos y nos salimos antes<br/>
+- Mejora:Tratar de sacar el día de reunión completo para poder avanzar lo que esperamos.<br/>
+4 Dejar de hacer para mañana lo que podemos hacer hoy.<br/>
+- Ejemplo:Muchas veces que nos reunimos, identificamos mejoras y no las hacemos en el momento<br/>
+- Mejora:Una persona se encarga de hacer las revisiones generales y con cada persona encargada del proceso se sienta y hacen las respectivas correcciones.<br/>
 
 # Menos de
 1 No estancarnos en problemas mínimos, que nos impidan el avance del proyecto<br/>
