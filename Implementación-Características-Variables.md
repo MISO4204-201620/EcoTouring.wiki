@@ -5,7 +5,7 @@ Características:
 <table style="width:100%">
   <tr>
     <td>1 Blog</td>
-    <td>??</td> 
+    <td>Agregar Dependency / Proyecto aparte POM hijo</td> 
   </tr>
   <tr>
     <td>2 Redes sociales</td>
@@ -17,34 +17,13 @@ Características:
   </tr>
   <tr>
     <td>4 Reportes</td>
-    <td>??</td>
+    <td>Aspecto / Anotaciones</td>
   </tr>
   <tr>
     <td>5 Calificar servicios </td>
-    <td>??</td>
+    <td>Condition on constant</td>
   </tr>
 </table>
-
-
-Maven build profiles
-
-1 Escenarios concretos:
-
-Condition on constant:  Calificar servicios - Alejo
-Binary replacement: (meter todo el blog en un jar) - Se hace sobre el POM - redes sociales
-Multiple implementation of components: 
-AspectosJ:  Blog 
-Patrones (2) (vale uno que no resuelva variabilidad): login (factory, estrategy)
-front, hacer un nuevo servicio con la configuración
-
-2 Crear tres interfaces que respondan 
-
-3 Bono por usar o que usen el módulo opcional 
-
-
-Toca hacer que la app lea una configuración, no es el xml sino una lista de strings.  Se llama derivador y  puede ser un programa diferente que arme productos diferentes. Se puede cargar el list<String> en ejecuciòn o hacer properties derivado. O usar un template de maven.
-
-Binary replacement, maven
 
 Decorador para agregar funcionalidad de notificaciones, checkout + notificación/mensaje. Falta crear un if en el main, con un factory. Sirve para 2 o más  características concurrentes.
 
