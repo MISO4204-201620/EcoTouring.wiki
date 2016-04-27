@@ -24,8 +24,7 @@ Características:
     <td>Condition on constant</td>
   </tr>
 </table>
-<br/>
-<br/>
+
 <table>
   <tr>
     <td>1 aspecto o anotaciones más procesamiento</td>
@@ -40,7 +39,7 @@ Características:
     <td>blog</td>
   </tr>
   <tr>
-    <td>condición sobre constante o variable</td>
+    <td>1 condición sobre constante o variable</td>
     <td>calificación</td>
   </tr>
   <tr>
