@@ -1,12 +1,30 @@
 # Implementación Características Variables
 
+Características:
 
-Características variables:
-1 Blog
-2 Redes sociales
-3 Mensajería
-4 Reportes
-5 Calificar servicios 
+<table style="width:100%">
+  <tr>
+    <td>1 Blog</td>
+    <td>??</td> 
+  </tr>
+  <tr>
+    <td>2 Redes sociales</td>
+    <td>??</td>
+  </tr>
+  <tr>
+    <td>3 Mensajería</td>
+    <td>??</td>
+  </tr>
+  <tr>
+    <td>4 Reportes</td>
+    <td>??</td>
+  </tr>
+  <tr>
+    <td>5 Calificar servicios </td>
+    <td>??</td>
+  </tr>
+</table>
+
 
 Maven build profiles
 
