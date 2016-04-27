@@ -2,7 +2,7 @@
 
 Características:
 
-<table style="width:100%">
+<table>
   <tr>
     <td>1 Blog</td>
     <td>Agregar Dependency / Proyecto aparte POM hijo</td> 
@@ -22,6 +22,30 @@ Características:
   <tr>
     <td>5 Calificar servicios </td>
     <td>Condition on constant</td>
+  </tr>
+</table>
+<br/>
+<br/>
+<table>
+  <tr>
+    <td>1 aspecto o anotaciones más procesamiento</td>
+    <td>Reportes</td> 
+  </tr>
+  <tr>
+    <td>2 patrones</td>
+    <td>redes sociales</td>
+  </tr>
+  <tr>
+    <td>1 servicio rest</td>
+    <td>blog</td>
+  </tr>
+  <tr>
+    <td>condición sobre constante o variable</td>
+    <td>calificación</td>
+  </tr>
+  <tr>
+    <td>1 dependencia o modulo maven</td>
+    <td>mensajería</td>
   </tr>
 </table>
 
