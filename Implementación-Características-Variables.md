@@ -31,7 +31,7 @@ Características:
     <td>Reportes</td> 
   </tr>
   <tr>
-    <td>2 patrones, 1 módulo, 1 core (documentación)</td>
+    <td>2 patrones: 1 módulo, 1 core (documentación)</td>
     <td>redes sociales</td>
   </tr>
   <tr>
