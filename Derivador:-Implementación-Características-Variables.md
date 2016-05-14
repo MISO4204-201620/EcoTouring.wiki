@@ -28,7 +28,7 @@ Características:
 <table>
   <tr>
     <td>1 aspecto o anotaciones más procesamiento</td>
-    <td>Reportes</td> 
+    <td>Notificaciones -> Mensaje al inbox</td> 
   </tr>
   <tr>
     <td>2 patrones: 1 módulo, 1 core (documentación)</td>
