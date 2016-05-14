@@ -44,7 +44,7 @@ Características:
   </tr>
   <tr>
     <td>1 dependencia o modulo maven</td>
-    <td>mensajería</td>
+    <td>Reportes</td>
   </tr>
 </table>
 
