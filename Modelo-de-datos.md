@@ -40,3 +40,16 @@
 </table>
 
 <img src="https://github.com/MISO4204-201620/EcoTouring/blob/master/images/modeloEr.png">
+
+<h1>Datos BD</h1>
+</br>
+<table style="width:100%">
+  <tr>
+    <td>Host</td>
+    <td>54.174.139.165</td>
+  </tr>
+  <tr>
+    <td>Port</td>
+    <td>1521</td>
+  </tr>
+</table>
