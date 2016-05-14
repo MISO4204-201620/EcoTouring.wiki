@@ -45,11 +45,18 @@
 </br>
 <table style="width:100%">
   <tr>
-    <td>Host</td>
-    <td>54.174.139.165</td>
+    <td>USER</td>
+    <td>emm@hotmail.com</td>
+    <td>Lilu0217_</td>
   </tr>
   <tr>
-    <td>Port</td>
-    <td>1521</td>
+    <td>SUPPLIER</td>
+    <td>travel1@gmail.com</td>
+    <td>prueba0217</td>
+  </tr>
+  <tr>
+    <td>ADMIN</td>
+    <td>rutica11@hotmail.es</td>
+    <td>Lilu0217_</td>
   </tr>
 </table>
